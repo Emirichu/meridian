@@ -13,6 +13,11 @@
 
 # Meridian
 
+**In short:** Which broke, high-inflation countries are really fixing themselves, the way Argentina did under Milei? This free dashboard scores about 197 countries from 0 to 100 on IMF and World Bank data that refreshes weekly, with an AI analyst that explains each score and cites sources.
+
+- **Honest about limits:** a high score means the turnaround story checks out on the numbers, not that it will make money. The site tests its own idea and reports the weak result.
+- **Live:** meridian-zeta-neon.vercel.app
+
 Live site: **[meridian-zeta-neon.vercel.app](https://meridian-zeta-neon.vercel.app)**
 
 **Meridian is a free research dashboard that scores every country on the reform-turnaround playbook: a broke, high-inflation country gets a leader who actually fixes it.** Argentina under Milei is the template. Kill the deficit, free the currency, crush inflation, and the country's assets can re-rate. Meridian scores ~197 countries 0-100 on live IMF and World Bank data that refreshes itself weekly, layers hand-researched context on top with sources attached, and has an AI analyst that reads the same numbers plus fresh web research and explains what it sees, with citations.
